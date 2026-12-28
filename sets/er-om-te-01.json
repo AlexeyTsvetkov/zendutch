@@ -1,0 +1,126 @@
+{
+  "id": "er-om-te-01",
+  "title": "er, om ... te, hoeven niet te, and comparatives",
+  "description": "Read sentences with er, om ... te (in order to), hoeven niet te (do not have to), and comparisons with dan.",
+  "created": "2026-12-28",
+  "skill": "grammar",
+  "tags": ["grammar", "word order"],
+  "newWords": [],
+  "exercises": [
+    {
+      "id": "er-is",
+      "type": "choice",
+      "instruction": "Choose the right word",
+      "prompt": "___ is morgen een vergadering om tien uur.",
+      "options": ["Er", "Het", "Daar"],
+      "answer": "Er",
+      "keepOrder": true,
+      "words": ["er", "de vergadering"],
+      "explanation": "**Er is / er zijn** = there is / there are."
+    },
+    {
+      "id": "er-quantity",
+      "type": "choice",
+      "instruction": "Choose the right word",
+      "prompt": "Hoeveel mensen werken ___ op uw afdeling?",
+      "options": ["er", "het", "ze"],
+      "answer": "er",
+      "keepOrder": true,
+      "words": ["er", "hoeveel", "de afdeling"],
+      "explanation": "After *hoeveel* (how many) or a number without a specific subject, Dutch uses **er**."
+    },
+    {
+      "id": "om-te-purpose",
+      "type": "choice",
+      "instruction": "Choose the right word",
+      "prompt": "Bel ons vóór vrijdag ___ een nieuwe afspraak te maken.",
+      "options": ["om", "voor", "met"],
+      "answer": "om",
+      "words": ["om", "de afspraak"],
+      "explanation": "**Om ... te + infinitive** = (in order) to do something."
+    },
+    {
+      "id": "om-te-separable",
+      "type": "choice",
+      "instruction": "Choose the right form",
+      "prompt": "Vergeet niet om uw paspoort ___.",
+      "options": ["mee te nemen", "te meenemen", "neemt mee"],
+      "answer": "mee te nemen",
+      "words": ["vergeten", "om", "meenemen", "het paspoort"],
+      "explanation": "With a separable verb, **te** goes between the particle and the verb: **mee te nemen**, **in te vullen**, **aan te vragen**."
+    },
+    {
+      "id": "hoeven-meaning",
+      "type": "choice",
+      "instruction": "Wat betekent deze zin? (What does this sentence mean?)",
+      "prompt": "U hoeft de korting niet zelf aan te vragen.",
+      "options": [
+        "Aanvragen is niet nodig.",
+        "U mag de korting niet aanvragen.",
+        "U moet de korting zelf aanvragen."
+      ],
+      "answer": "Aanvragen is niet nodig.",
+      "words": ["u hoeft niet", "de korting", "aanvragen"],
+      "explanation": "**U hoeft ... niet ... te** = you do not have to (not necessary — the opposite of *u moet*, not *u mag niet*)."
+    },
+    {
+      "id": "hoeven-verb",
+      "type": "choice",
+      "instruction": "Choose the right verb",
+      "prompt": "De cursus is gratis. U ___ niets te betalen.",
+      "options": ["hoeft", "moet", "mag"],
+      "answer": "hoeft",
+      "words": ["u hoeft niet", "gratis", "betalen"],
+      "explanation": "**Hoeft ... te** pairs with *niet / niets / geen* to mean \"do not have to\" (*moet* and *mag* never take *te*)."
+    },
+    {
+      "id": "comp-dan",
+      "type": "choice",
+      "instruction": "Choose the right word",
+      "prompt": "De trein is duurder ___ de bus, maar hij is sneller.",
+      "options": ["dan", "als", "want"],
+      "answer": "dan",
+      "words": ["dan", "duur", "snel"],
+      "explanation": "After a comparative (**-er**: *duurder, groter, sneller*), Dutch uses **dan** (than)."
+    },
+    {
+      "id": "comp-superlative",
+      "type": "choice",
+      "instruction": "Choose the right form",
+      "prompt": "Het abonnement Basis is het ___.",
+      "options": ["goedkoopst", "goedkoper", "goedkoop"],
+      "answer": "goedkoopst",
+      "words": ["goedkoop", "het abonnement"],
+      "explanation": "Superlative after *het*: adjective + **-st** (*het goedkoopst* = the cheapest)."
+    },
+    {
+      "id": "cloze-notice",
+      "type": "cloze",
+      "bank": true,
+      "title": "Informatie voor bezoekers",
+      "instruction": "Complete the notice with the right small words.",
+      "text": "{{Er}} is morgen een vergadering over het nieuwe rooster. U {{hoeft}} niet {{te}} komen als u vrij bent. Bel ons {{om}} een afspraak te maken. De winkel is morgen langer open {{dan}} op maandag.",
+      "distractors": ["moet", "als"],
+      "words": ["er", "u hoeft niet", "om", "om", "dan"],
+      "explanation": "**Er is** (there is), **hoeft niet te** (don't have to), **om ... te** (in order to), **langer ... dan** (longer than)."
+    },
+    {
+      "id": "order-hoeft",
+      "type": "order",
+      "sentence": "U hoeft morgen niet te komen.",
+      "words": ["u hoeft niet", "morgen", "komen"],
+      "translation": "You do not have to come tomorrow.",
+      "alternatives": ["Morgen hoeft u niet te komen."],
+      "explanation": "**Hoeft** is in position 2, and **te komen** goes to the end."
+    },
+    {
+      "id": "order-om-te",
+      "type": "order",
+      "sentence": "Ik ga naar de winkel om brood te kopen.",
+      "words": ["gaan", "de winkel", "om", "het brood", "kopen"],
+      "translation": "I am going to the shop to buy bread.",
+      "chunks": ["Ik ga", "naar de winkel", "om", "brood", "te kopen"],
+      "explanation": "**Om ... te kopen** stands after the main clause."
+    }
+  ]
+}

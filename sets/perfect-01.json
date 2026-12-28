@@ -1,0 +1,117 @@
+{
+  "id": "perfect-01",
+  "title": "Perfect tense in letters and daily life",
+  "description": "Recognize regular, prefix, separable, and irregular past participles with hebben and zijn.",
+  "created": "2026-12-28",
+  "skill": "grammar",
+  "tags": ["grammar", "perfect tense"],
+  "newWords": [],
+  "exercises": [
+    {
+      "id": "regular-sturen",
+      "type": "choice",
+      "instruction": "Choose the past participle",
+      "prompt": "Ik heb de brief gisteren ___.",
+      "options": ["gestuurd", "stuur", "sturen"],
+      "answer": "gestuurd",
+      "words": ["sturen", "de brief"],
+      "explanation": "Regular verb: **ge-** + stem + **-d/-t** (*sturen* → **gestuurd**)."
+    },
+    {
+      "id": "prefix-ontvangen",
+      "type": "choice",
+      "instruction": "Choose the past participle",
+      "prompt": "Wij hebben uw brief gisteren ___.",
+      "options": ["ontvangen", "geontvangen", "ontvangt"],
+      "answer": "ontvangen",
+      "words": ["ontvangen", "de brief"],
+      "explanation": "Verbs starting with **be-, ver-, ont-, ge-** do not get **ge-** (*ontvangen* → **ontvangen**)."
+    },
+    {
+      "id": "prefix-betalen",
+      "type": "choice",
+      "instruction": "Choose the past participle",
+      "prompt": "U heeft de huur van deze maand nog niet ___.",
+      "options": ["betaald", "gebetaald", "betaalt"],
+      "answer": "betaald",
+      "words": ["betalen", "de huur", "nog niet"],
+      "explanation": "**be-** gets no *ge-*: *betalen* → **betaald**. And *nog niet* = not yet."
+    },
+    {
+      "id": "separable-afzeggen",
+      "type": "choice",
+      "instruction": "Choose the past participle",
+      "prompt": "Hij heeft de afspraak met de dokter ___.",
+      "options": ["afgezegd", "geafzegd", "afzegt"],
+      "answer": "afgezegd",
+      "words": ["afzeggen", "de afspraak"],
+      "explanation": "Separable verbs put **-ge-** in the middle: *af* + **ge** + *zegd* = **afgezegd**."
+    },
+    {
+      "id": "zijn-geweest",
+      "type": "choice",
+      "instruction": "hebben or zijn?",
+      "prompt": "Ik ___ gisteren bij de dokter geweest.",
+      "options": ["ben", "heb", "word"],
+      "answer": "ben",
+      "keepOrder": true,
+      "words": ["zijn", "de dokter"],
+      "explanation": "*Zijn* takes **zijn** in the perfect tense: *ik **ben** ... **geweest*** (I was / have been)."
+    },
+    {
+      "id": "zijn-begonnen",
+      "type": "choice",
+      "instruction": "hebben or zijn?",
+      "prompt": "De cursus ___ op maandag begonnen.",
+      "options": ["is", "heeft", "wordt"],
+      "answer": "is",
+      "keepOrder": true,
+      "words": ["beginnen", "de cursus"],
+      "explanation": "*Beginnen* takes **zijn**: *De cursus **is** begonnen* = The course started (active past, not passive)."
+    },
+    {
+      "id": "irregular-match",
+      "type": "match",
+      "instruction": "Match each verb with its irregular past participle",
+      "pairs": [
+        { "left": "zijn", "right": "geweest", "words": ["zijn"] },
+        { "left": "gaan", "right": "gegaan", "words": ["gaan"] },
+        { "left": "krijgen", "right": "gekregen", "words": ["krijgen"] },
+        { "left": "schrijven", "right": "geschreven", "words": ["schrijven"] },
+        { "left": "nemen", "right": "genomen", "words": ["nemen"] },
+        { "left": "kopen", "right": "gekocht", "words": ["kopen"] }
+      ],
+      "explanation": "Watch the vowel shifts: *ij → e* (**gekregen, geschreven**), *e → o* (**genomen**), and *kopen → **gekocht***."
+    },
+    {
+      "id": "letter-cloze",
+      "type": "cloze",
+      "bank": true,
+      "title": "Gisteren bij de gemeente",
+      "instruction": "Place the right past participle in each gap.",
+      "text": "Ik heb mijn paspoort gisteren {{opgehaald}}. Daarna heb ik een brief van de dokter {{gekregen}}, maar ik heb de brief nog niet {{gelezen}}. Ik heb het formulier al {{ingevuld}}. Mijn buurman is naar huis {{gegaan}}.",
+      "distractors": ["gesproken", "verkocht"],
+      "words": ["ophalen", "krijgen", "lezen", "invullen", "gaan"],
+      "explanation": "Separable verbs take **-ge-** in the middle (**opgehaald, ingevuld**); *gaan* uses **zijn** (*is gegaan*)."
+    },
+    {
+      "id": "order-paspoort",
+      "type": "order",
+      "sentence": "Ik heb mijn paspoort al opgehaald.",
+      "words": ["hebben", "het paspoort", "al", "ophalen"],
+      "translation": "I have already picked up my passport.",
+      "alternatives": ["Mijn paspoort heb ik al opgehaald."],
+      "explanation": "**Heb** goes in position 2, and the past participle (**opgehaald**) goes to the end."
+    },
+    {
+      "id": "order-trein",
+      "type": "order",
+      "sentence": "De trein is vandaag te laat gekomen.",
+      "words": ["de trein", "vandaag", "te laat", "komen"],
+      "translation": "The train arrived too late today.",
+      "alternatives": ["Vandaag is de trein te laat gekomen."],
+      "chunks": ["De trein", "is", "vandaag", "te laat", "gekomen"],
+      "explanation": "*Komen* takes **zijn** (*is ... gekomen*), with the participle at the end."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "separable-01",
+  "title": "Split separable verbs and subordinate clauses",
+  "description": "Find the particle at the end of a main clause, and put the verb at the end after omdat, hoewel, voordat, nadat, zodat, and indien.",
+  "created": "2026-12-28",
+  "skill": "grammar",
+  "tags": ["grammar", "word order"],
+  "newWords": [],
+  "exercises": [
+    {
+      "id": "particle-invullen",
+      "type": "choice",
+      "instruction": "Choose the particle at the end of the sentence",
+      "prompt": "Vul het formulier uiterlijk vrijdag ___.",
+      "options": ["in", "op", "uit"],
+      "answer": "in",
+      "words": ["invullen", "het formulier", "uiterlijk"],
+      "explanation": "**Invullen** (to fill in) splits in a command: *Vul ... **in***."
+    },
+    {
+      "id": "particle-doorgeven",
+      "type": "choice",
+      "instruction": "Choose the particle at the end of the sentence",
+      "prompt": "Geef uw nieuwe adres binnen twee weken aan ons ___.",
+      "options": ["door", "af", "mee"],
+      "answer": "door",
+      "words": ["doorgeven", "het adres", "binnen"],
+      "explanation": "**Doorgeven** (to pass on / report) splits: *Geef ... **door***."
+    },
+    {
+      "id": "particle-uitzetten",
+      "type": "choice",
+      "instruction": "Choose the particle at the end of the sentence",
+      "prompt": "Zet de verwarming en het licht ___.",
+      "options": ["uit", "in", "af"],
+      "answer": "uit",
+      "words": ["uitzetten", "de verwarming", "het licht"],
+      "explanation": "**Uitzetten** (to turn off) splits: *Zet ... **uit***."
+    },
+    {
+      "id": "particle-opzeggen",
+      "type": "choice",
+      "instruction": "Choose the particle at the end of the sentence",
+      "prompt": "Zeg uw abonnement vóór de eerste van de maand ___.",
+      "options": ["op", "aan", "mee"],
+      "answer": "op",
+      "words": ["opzeggen", "het abonnement"],
+      "explanation": "**Opzeggen** (to cancel a contract) splits: *Zeg ... **op***."
+    },
+    {
+      "id": "conn-omdat",
+      "type": "choice",
+      "instruction": "Choose the connector",
+      "prompt": "Ik kom vaak te laat op het werk, ___ ik twee keer moet overstappen.",
+      "options": ["omdat", "hoewel", "zodat"],
+      "answer": "omdat",
+      "words": ["omdat", "overstappen"],
+      "explanation": "**Omdat** (because) gives the reason and sends the verbs (**moet overstappen**) to the end."
+    },
+    {
+      "id": "conn-hoewel",
+      "type": "choice",
+      "instruction": "Choose the connector",
+      "prompt": "___ ik op tijd opsta, kom ik soms te laat op het werk.",
+      "options": ["Hoewel", "Omdat", "Zodat"],
+      "answer": "Hoewel",
+      "words": ["hoewel", "opstaan"],
+      "explanation": "**Hoewel** (although) shows contrast, and the separable verb rejoins at the end: **opsta**."
+    },
+    {
+      "id": "conn-zodat",
+      "type": "choice",
+      "instruction": "Choose the connector",
+      "prompt": "Geef uw telefoonnummer aan de dokter door, ___ hij u kan bellen.",
+      "options": ["zodat", "hoewel", "nadat"],
+      "answer": "zodat",
+      "words": ["zodat", "doorgeven"],
+      "explanation": "**Zodat** (so that) introduces the purpose and puts **kan bellen** at the end."
+    },
+    {
+      "id": "conn-nadat",
+      "type": "choice",
+      "instruction": "Choose the connector",
+      "prompt": "Stuur het formulier terug, ___ u alle vragen heeft ingevuld.",
+      "options": ["nadat", "voordat", "terwijl"],
+      "answer": "nadat",
+      "words": ["nadat", "terugsturen", "invullen"],
+      "explanation": "**Nadat** (after) fits: you fill in the questions first, then send the form back."
+    },
+    {
+      "id": "order-afzeggen",
+      "type": "order",
+      "sentence": "Ik zeg de afspraak morgen af.",
+      "words": ["afzeggen", "de afspraak", "morgen"],
+      "translation": "I am cancelling the appointment tomorrow.",
+      "alternatives": [
+        "Morgen zeg ik de afspraak af.",
+        "Ik zeg morgen de afspraak af."
+      ],
+      "explanation": "**Afzeggen** splits in a main clause: *zeg* in position 2, **af** at the very end."
+    },
+    {
+      "id": "order-omdat",
+      "type": "order",
+      "sentence": "Ik blijf thuis, omdat ik ziek ben.",
+      "words": ["blijven", "thuis", "omdat", "ziek"],
+      "translation": "I am staying home because I am sick.",
+      "chunks": ["Ik blijf thuis,", "omdat", "ik", "ziek", "ben"],
+      "explanation": "After **omdat**, the verb (**ben**) moves to the end of the clause."
+    },
+    {
+      "id": "order-indien",
+      "type": "order",
+      "sentence": "Indien u het abonnement opzegt, krijgt u een brief.",
+      "words": ["indien", "het abonnement", "opzeggen", "krijgen", "de brief"],
+      "translation": "If you cancel the subscription, you get a letter.",
+      "chunks": ["Indien", "u", "het abonnement", "opzegt,", "krijgt", "u", "een brief"],
+      "explanation": "In a subclause, **opzeggen** rejoins at the end (**opzegt**); when the subclause comes first, the main clause starts with the verb (**krijgt u**)."
+    }
+  ]
+}
