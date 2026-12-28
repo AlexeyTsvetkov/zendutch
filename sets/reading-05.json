@@ -1,0 +1,114 @@
+{
+  "id": "reading-05",
+  "title": "Deadlines, conditions, and cancellations",
+  "description": "Two A2 exam notices with separable verbs, subordinate clauses, hoeven niet te, and paired date traps.",
+  "created": "2026-12-28",
+  "skill": "reading",
+  "tags": ["exam"],
+  "newWords": [],
+  "exercises": [
+    {
+      "id": "verwarming-sleutel",
+      "type": "reading",
+      "label": "Mededeling",
+      "title": "Werk aan de verwarming",
+      "timeLimitMinutes": 4,
+      "text": "Beste buren,\n\nDonderdag 14 januari begint het werk aan de verwarming om 9.00 uur. De monteurs werken tot 16.00 uur. Zet de verwarming op woensdagavond al uit, voordat de monteurs komen.\n\nU hoeft donderdag niet thuis te blijven, als u uw sleutel uiterlijk woensdag 17.00 uur bij de buurman op nummer 12 inlevert. Vergeet niet om een briefje met uw naam en huisnummer mee te geven.\n\nHeeft u vragen? Bel ons dan vóór woensdag 12.00 uur.",
+      "glossary": {
+        "de monteurs": "the technicians",
+        "het briefje": "short note",
+        "meegeven": "give along with"
+      },
+      "questions": [
+        {
+          "id": "sleutel-inleveren",
+          "question": "Mevrouw De Vries moet donderdag werken. Zij wil de sleutel bij de buurman geven. Wanneer moet zij dat uiterlijk doen?",
+          "options": [
+            "Woensdag om 12.00 uur.",
+            "Woensdag om 17.00 uur.",
+            "Donderdag om 9.00 uur."
+          ],
+          "answer": "Woensdag om 17.00 uur.",
+          "words": ["uiterlijk", "inleveren", "de sleutel"],
+          "explanation": "Match each time to its verb: **woensdag 12.00 uur** is for calling with questions; **woensdag 17.00 uur** is for handing in the key (*inleveren*)."
+        },
+        {
+          "id": "thuis-blijven",
+          "question": "Moet iedereen donderdag thuis blijven?",
+          "options": [
+            "Ja, tot 16.00 uur.",
+            "Nee, u kunt de sleutel bij de buurman inleveren.",
+            "Alleen als u de verwarming niet heeft uitgezet."
+          ],
+          "answer": "Nee, u kunt de sleutel bij de buurman inleveren.",
+          "words": ["u hoeft niet", "blijven", "inleveren"],
+          "explanation": "**U hoeft donderdag niet thuis te blijven** = you do not have to stay home, if you hand in your key."
+        },
+        {
+          "id": "verwarming-uit",
+          "question": "Wanneer moet de verwarming uit zijn?",
+          "options": [
+            "Op woensdagavond al.",
+            "Pas donderdag om 9.00 uur.",
+            "Donderdag om 16.00 uur."
+          ],
+          "answer": "Op woensdagavond al.",
+          "words": ["uitzetten", "al", "voordat"],
+          "explanation": "**Zet de verwarming op woensdagavond al uit** — *uitzetten* splits, and *al* means already on Wednesday evening."
+        }
+      ]
+    },
+    {
+      "id": "abonnement-opzeggen",
+      "type": "reading",
+      "label": "Brief",
+      "title": "Uw abonnement en betaling",
+      "timeLimitMinutes": 5,
+      "text": "Geachte klant,\n\nU kunt uw abonnement elke maand opzeggen. Zeg het abonnement vóór de 15e van de maand op, zodat het op de eerste dag van de volgende maand stopt. Indien u het abonnement pas na de 15e opzegt, betaalt u de volgende maand nog wel.\n\nU kunt alleen per e-mail of per brief opzeggen. U hoeft ons niet te bellen. U krijgt uiterlijk binnen vijf werkdagen een bevestiging per e-mail.\n\nHeeft u de rekening van deze maand al betaald? Dan hoeft u niets meer te doen.",
+      "glossary": {
+        "pas": "not until, only",
+        "wel": "indeed, still (contrast)",
+        "de bevestiging": "confirmation",
+        "de werkdagen": "working days"
+      },
+      "questions": [
+        {
+          "id": "ali-februari",
+          "question": "Ali wil vanaf 1 maart niet meer betalen. Hij zegt zijn abonnement op 20 februari op. Wat klopt?",
+          "options": [
+            "Ali betaalt in maart niet meer.",
+            "Ali betaalt in maart nog wel.",
+            "Ali krijgt vóór 15 februari een bevestiging."
+          ],
+          "answer": "Ali betaalt in maart nog wel.",
+          "words": ["indien", "opzeggen", "betalen"],
+          "explanation": "20 February is after the 15th: **Indien u het abonnement pas na de 15e opzegt, betaalt u de volgende maand nog wel**."
+        },
+        {
+          "id": "hoe-opzeggen",
+          "question": "Hoe kunt u het abonnement opzeggen?",
+          "options": [
+            "Alleen per telefoon.",
+            "Per e-mail of per brief.",
+            "U moet eerst bellen en daarna een brief sturen."
+          ],
+          "answer": "Per e-mail of per brief.",
+          "words": ["opzeggen", "u hoeft niet", "bellen"],
+          "explanation": "**Alleen per e-mail of per brief**, and **U hoeft ons niet te bellen** (you don't have to call)."
+        },
+        {
+          "id": "bevestiging-wanneer",
+          "question": "Wanneer krijgt u een bevestiging?",
+          "options": [
+            "Vóór de 15e van de maand.",
+            "Op de eerste dag van de volgende maand.",
+            "Uiterlijk binnen vijf werkdagen."
+          ],
+          "answer": "Uiterlijk binnen vijf werkdagen.",
+          "words": ["uiterlijk", "binnen", "krijgen"],
+          "explanation": "Watch the paired dates: the 15th is the cutoff to cancel; the confirmation arrives **uiterlijk binnen vijf werkdagen**."
+        }
+      ]
+    }
+  ]
+}
